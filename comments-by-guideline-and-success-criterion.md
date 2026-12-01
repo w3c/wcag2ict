@@ -265,7 +265,7 @@ The [Intent section in Understanding 1.4.4 Resize Text](https://www.w3.org/WAI/W
 For non-web software, sometimes the platform provides text scaling to 200% for most, but not all text (e.g. headings, which are naturally large, may not be increased in size to 200%, but other text does increase to 200%). In such cases, authors would only need to support text scaling to the extent provided by user settings in the platform, without losing text-size semantics, content or functionality, to satisfy this success criterion.</div>
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see  [Success criteria problematic for closed functionality, 1.4.4 Resize Text](#problematic-for-closed-resize-text).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 1.4.4 Resize Text](#problematic-for-closed-resize-text).</div>
 
 ##### images-of-text
 
