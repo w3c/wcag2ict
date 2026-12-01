@@ -71,7 +71,7 @@ Some pre-programmed interactions (e.g., a game or VR) are considered “synchron
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Sign Language (Prerecorded)](#problematic-for-closed-sign-language-prerecorded).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 1.2.6 Sign Language (Prerecorded)](#problematic-for-closed-sign-language-prerecorded).</div>
 
 ##### extended-audio-description-prerecorded
 
@@ -98,7 +98,7 @@ Prerecorded media is defined as information that is not live. Media content that
 
 <div class="note wcag2ict">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Media Alternative (Prerecorded)](#problematic-for-closed-media-alternative-prerecorded).
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 1.2.8 Media Alternative (Prerecorded)](#problematic-for-closed-media-alternative-prerecorded).
 
 </div>
 
@@ -118,7 +118,7 @@ When captions are provided, to satisfy this success criterion, they would have t
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Audio-only (Live)](#problematic-for-closed-audio-only-live).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 1.2.9 Audio-only (Live)](#problematic-for-closed-audio-only-live).</div>
 
 #### 1.3 Adaptable
 
@@ -141,7 +141,7 @@ Although non-web software that is not implemented using markup languages is not 
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Identify Purpose](#problematic-for-closed-identify-purpose).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 1.3.6 Identify Purpose](#problematic-for-closed-identify-purpose).</div>
 
 #### 1.4 Distinguishable
 
@@ -191,7 +191,7 @@ Content is not required to use these values. The requirement is that a mechanism
 
 <div class="note wcag2ict">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Visual Presentation](#problematic-for-closed-visual-presentation).
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 1.4.8 Visual Presentation](#problematic-for-closed-visual-presentation).
 </div>
 
 ##### images-of-text-no-exception
@@ -202,7 +202,7 @@ This applies directly as written, and as described in [Intent from Understanding
 
 <div class="note wcag2ict">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Images of Text (No Exception)](#problematic-for-closed-images-of-text-no-exception).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 1.4.9 Images of Text (No Exception)](#problematic-for-closed-images-of-text-no-exception).</div>
 
 ### 2. Operable
 
@@ -243,7 +243,7 @@ In such cases, the non-web software may require alternate input and control meth
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Keyboard (No Exception)](#problematic-for-closed-keyboard-no-exception).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 2.1.3 Keyboard (No Exception)](#problematic-for-closed-keyboard-no-exception).</div>
 
 #### 2.2 Enough Time
 
@@ -267,7 +267,7 @@ This applies directly as written, and as described in [Intent from Understanding
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Re-authenticating](#problematic-for-closed-re-authentication).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 2.2.5 Re-authenticating](#problematic-for-closed-re-authentication).</div>
 
 ##### timeouts
 
@@ -330,7 +330,7 @@ Sets of software that meet this definition appear to be extremely rare.</div>
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Location](#problematic-for-closed-location).
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 2.4.8 Location](#problematic-for-closed-location).
 </div>
 
 ##### link-purpose-link-only
@@ -344,7 +344,7 @@ In non-web documents or non-web software, a “link” is any user interface con
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Link Purpose (Link Only)](#problematic-for-closed-link-purpose-link-only).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 2.4.9 Link Purpose (Link Only)](#problematic-for-closed-link-purpose-link-only).</div>
 
 ##### section-headings
 
@@ -367,7 +367,7 @@ This criterion applies when focus can be moved using a keyboard interface. Some 
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Focus Not Obscured (Enhanced)](#problematic-for-closed-focus-not-obscured).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 2.4.12 Focus Not Obscured (Enhanced)](#problematic-for-closed-focus-not-obscured).</div>
 
 ##### focus-appearance
 
@@ -405,7 +405,7 @@ This criterion applies when focus can be moved using a keyboard interface. Some 
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Focus Appearance](#problematic-for-closed-focus-appearance).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 2.4.13 Focus Appearance](#problematic-for-closed-focus-appearance).</div>
 
 #### 2.5 Input Modalities
 
@@ -444,7 +444,7 @@ Some non-web document formats are designed for viewing at a wide range of zoom l
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Target Size (Enhanced)](#problematic-for-closed-target-size-enhanced).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 2.5.5 Target Size (Enhanced)](#problematic-for-closed-target-size-enhanced).</div>
 
 ##### concurrent-input-mechanisms
 
@@ -542,7 +542,7 @@ This success criterion is problematic to apply to static non-web documents. Howe
 
 <div class="note wcag2ict software">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Help](#problematic-for-closed-help).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 3.3.5 Help](#problematic-for-closed-help).</div>
 
 ##### error-prevention-all
 
@@ -583,4 +583,4 @@ There are cases where non-web software has an authentication process and no alte
 
 <div class="note wcag2ict">
 
-For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, Accessible Authentication (Enhanced)](#problematic-for-closed-accessible-authentication-enhanced).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 3.3.9 Accessible Authentication (Enhanced)](#problematic-for-closed-accessible-authentication-enhanced).</div>
