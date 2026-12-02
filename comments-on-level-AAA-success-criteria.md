@@ -475,6 +475,10 @@ This success criterion applies as written, as described in [Intent from Understa
 Help is a mechanism for software that can provide definitions of words or phrases. This would address the user needs identified in [Intent from Understanding Success Criterion 3.1.3](https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html#intent).
 </div>
 
+<div class="note wcag2ict software">
+
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 3.1.3 Unusual Words](#problematic-for-closed-unusual-words).</div>
+
 ##### abbreviations
 
 ##### Applying SC 3.1.4 Abbreviations to non-web documents 
