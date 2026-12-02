@@ -738,7 +738,7 @@ This applies directly as written, and as described in [Intent from Understanding
 
 <div class="note wcag2ict software">
     
-See also the [Comments on Closed Functionality](#comments-on-closed-functionality).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 2.4.7 Focus Visible](#problematic-for-closed-focus-visible).</div>
 
 
 ##### focus-not-obscured-minimum
@@ -1067,6 +1067,10 @@ See [set of documents](#set-of-documents) and [set of software programs](#set-of
 <div class="note wcag2ict software">
 Sets of software that meet this definition appear to be extremely rare.</div>
 
+<div class="note wcag2ict software">
+
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 3.2.6 Consistent Help](#problematic-for-closed-consistent-help).</div>
+
 #### input-assistance
 
 ##### Applying Guideline 3.3 Input Assistance to non-web documents and non-web software
@@ -1160,7 +1164,7 @@ Any passwords used to unlock underlying [platform software](#platform-software) 
 There are cases where non-web software has an authentication process and no alternative or assistance mechanism is feasible, for example when entering a password when starting, powering on / turning on an ICT (device or otherwise). In such situations, it may not be possible for the non-web software to satisfy this success criterion.</div>
 <div class="note wcag2ict software">
     
-See also the [Comments on Closed Functionality](#comments-on-closed-functionality).</div>
+For general guidance, see also the [comments on closed functionality](#comments-on-closed-functionality). For commentary on the individual success criterion, see [Success criteria problematic for closed functionality, 3.3.8 Accessible Authentication (Minimum)](#problematic-for-closed-accessible-authentication-minimum).</div>
 
 ### robust
 
