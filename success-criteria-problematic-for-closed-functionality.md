@@ -56,13 +56,6 @@ Depends upon information in a programmatically determinable form; in the
 absence of programmatic capabilities, text labels need to be specific
 and be provided to the user in other modalities (e.g. auditory).
 
-### [1.3.6 Identify Purpose (Level AAA)](#identify-purpose) {#problematic-for-closed-identify-purpose}
-
-Depends upon information in a programmatically determinable form; in the
-absence of programmatic capabilities, information on the purpose of user
-interface components, icons and regions need to be specific and be
-provided to the user in other modalities (e.g. auditory).
-
 ### [1.4.2 Audio Control](#audio-control) {#problematic-for-closed-audio-control}
 
 The intent of this success criterion is to avoid interference of audio
@@ -326,6 +319,13 @@ One of the options available to authors for Success Criterion 1.2.9 is
 providing a media alternative that is text which, in the absence of
 connected assistive technology, would need to be made available in
 different modalities.
+
+### [1.3.6 Identify Purpose (Level AAA)](#identify-purpose) {#problematic-for-closed-identify-purpose}
+
+Depends upon information in a programmatically determinable form; in the
+absence of programmatic capabilities, information on the purpose of user
+interface components, icons and regions need to be specific and be
+provided to the user in other modalities (e.g. auditory).
 
 ### [1.4.8 Visual Presentation (Level AAA)](#visual-presentation) {#problematic-for-closed-visual-presentation}
 
