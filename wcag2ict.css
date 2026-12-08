@@ -2,7 +2,7 @@
 .wcag-quote .ednote,
 .wcag-quote .example {
   font-style: italic;
-  background-color: #EEE;
+  background-color: rgba(127, 127, 127, .12);
   border-left-style: none;
 }
 
