@@ -270,7 +270,7 @@ for ICT with closed functionality:
   be needed, such as an identity card scanner.
 - Where standards for banking or security have authentication
   requirements that are regulated or strictly enforced, those
-  requirements may be judged to take legal precedence over Success
+  requirements may clash with Success
   Criterion 3.3.8 Accessible Authentication (Minimum).
 
 ### [4.1.1 Parsing](#parsing21) {#problematic-for-closed-parsing21}
