@@ -1,40 +1,5 @@
 Comments on Level AAA success criteria
 --------------------------------------
-<div class="ednote">
-  
-The WCAG2ICT Task Force is in process of adding guidance for Level AAA success criteria. We are seeking feedback on the following sections:
-- [1.2.6 Sign Language (Prerecorded)](#sign-language-prerecorded)
-- [1.2.7 Extended Audio Description (Prerecorded)](#extended-audio-description-prerecorded)
-- [1.2.8 Media Alternative (Prerecorded)](#media-alternative-prerecorded)
-- [1.2.9 Audio-only (Live)](#audio-only-live)
-- [1.3.6 Identify Purpose](#identify-purpose)
-- [1.4.6 Contrast (Enhanced)](#contrast-enhanced)
-- [1.4.7 Low or No Background Audio](#low-or-no-background-audio)
-- [1.4.8 Visual Presentation](#visual-presentation)
-- [1.4.9 Images of Text (No Exception)](#images-of-text-no-exception)
-- [2.1.3 Keyboard (No Exception)](#keyboard-no-exception)
-- [2.2.3 No Timing](#no-timing)
-- [2.2.4 Interruptions](#interruptions)
-- [2.2.5 Re-authenticating](#re-authenticating)
-- [2.2.6 Timeouts](#timeouts)
-- [2.3.2 Three Flashes](#three-flashes)
-- [2.3.3 Animation from Interactions](#animation-from-interactions)
-- [2.4.8 Location](#location)
-- [2.4.9 Link Purpose (Link Only)](#link-purpose-link-only)
-- [2.4.10 Section Headings](#section-headings)
-- [2.4.12 Focus Not Obscured (Enhanced)](#focus-not-obscured-enhanced)
-- [2.4.13 Focus Appearance](#focus-appearance)
-- [2.5.5 Target Size (Enhanced)](#target-size-enhanced)
-- [2.5.6 Concurrent Input Mechanisms](#concurrent-input-mechanisms)
-- [3.1.3 Unusual Words](#unusual-words)
-- [3.1.4 Abbreviations](#abbreviations)
-- [3.1.5 Reading Level](#reading-level)
-- [3.1.6 Pronunciation](#pronunciation)
-- [3.2.5 Change on Request](#change-on-request)
-- [3.3.5 Help](#help)
-- [3.3.6 Error Prevention (All)](#error-prevention-all)
-- [3.3.9 Accessible Authentication (Enhanced)](#accessible-authentication-enhanced)
-</div>
 
 The sections that follow contain guidance on applying the Level AAA success criteria from WCAG 2 to non-web documents and non-web software. The text of each success criterion from WCAG 2 is copied as quoted text. Following that, the WCAG2ICT guidance is provided. The WCAG2ICT guidance can be found in the sections where the headings begin with "Applying..." to highlight that this is the content specific to this document. Within these sections custom notes added by WCAG2ICT are marked with the text "ADDED".
 
