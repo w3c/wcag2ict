@@ -358,7 +358,7 @@ Examples of sub-components that may receive a focus indicator are menu items in 
 
 <div class="note">
 
-Contrast calculations can be based on colors defined within the [technology](https://www.w3.org/TR/WCAG22/#dfn-technologies) (such as HTML, CSS and SVG). Pixels modified by **[user agent or platform software]** resolution enhancements and anti-aliasing can be ignored.</div>
+Contrast calculations can be based on colors defined within the [technology](https://www.w3.org/TR/WCAG22/#dfn-technologies) (such as HTML, CSS and SVG). Pixels modified by <INS>[**user agent or platform software**]</INS> resolution enhancements and anti-aliasing can be ignored.</div>
 
 <div class="note wcag2ict">
 
