@@ -418,7 +418,7 @@ This applies directly as written, and as described in [Intent from Understanding
 
 With these substitutions, it would read: 
 
-**2.5.6 Concurrent Input Mechanisms:** **[[Content](#content-on-and-off-the-web)]** does not restrict use of input modalities available on a platform except where the restriction is [essential](https://www.w3.org/TR/WCAG22/#dfn-essential), required to ensure the security of the content, or required to respect user settings.
+**2.5.6 Concurrent Input Mechanisms:** <INS>[**[Content](#content-on-and-off-the-web)**]</INS> does not restrict use of input modalities available on a platform except where the restriction is [essential](https://www.w3.org/TR/WCAG22/#dfn-essential), required to ensure the security of the content, or required to respect user settings.
 
 ### 3. Understandable
 
