@@ -346,7 +346,7 @@ With these substitutions, it would read:
 - has a contrast ratio of at least 3:1 between the same pixels in the focused and unfocused states.
 
 Exceptions:
-- The focus indicator is determined by the **[[user agent](https://www.w3.org/TR/WCAG22/#dfn-user-agents) or other platform software]** and cannot be adjusted by the author, or
+- The focus indicator is determined by the <INS>[**[user agent](https://www.w3.org/TR/WCAG22/#dfn-user-agents) or other platform software**]</INS> and cannot be adjusted by the author, or
 - The focus indicator and the indicator's background color are not modified by the author.
 
 <div class="note">
