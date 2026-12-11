@@ -1,15 +1,15 @@
 var respecConfig = {
 	noRecTrack: true,
 	tocIntroductory: true,
-	specStatus: "DNOTE",
+	specStatus: "NOTE",
 	maxTocLevel: 3,
 	shortName: "wcag2ict-22",
 	
-	// publishDate:  "2026-08-18",
+	publishDate:  "2027-02-02",
 	copyrightStart: "2022",
 	license: "document",
 	
-	previousPublishDate:  "2024-11-15",
+	previousPublishDate:  "2025-12-11",
 	previousMaturity:  "NOTE",
 	otherLinks: [
 		{
