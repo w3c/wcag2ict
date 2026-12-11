@@ -11,11 +11,10 @@ From the <a href=https://www.w3.org/TR/WCAG22/#wcag-2-layers-of-guidance target=
 
 From the <a href=https://www.w3.org/TR/WCAG22/#cc1 target="_blank">Conformance level</a> section of WCAG 2.2: 
 
-<div class="note">
-<blockquote>It is not recommended that Level AAA conformance be required as a general policy for entire sites because it is not possible to satisfy all Level AAA success criteria for some content.</blockquote></div>
+<blockquote>It is not recommended that Level AAA conformance be required as a general policy for entire sites because it is not possible to satisfy all Level AAA success criteria for some content.</blockquote>
 
 <div class="note wcag2ict">
-These two notes also apply, as written, to non-web software and non-web documents.</div>
+This commentary also applies, as written, to non-web software and non-web documents.</div>
   
 ### 1. Perceivable
 
