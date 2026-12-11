@@ -11,11 +11,10 @@ From the <a href=https://www.w3.org/TR/WCAG22/#wcag-2-layers-of-guidance target=
 
 From the <a href=https://www.w3.org/TR/WCAG22/#cc1 target="_blank">Conformance level</a> section of WCAG 2.2: 
 
-<div class="note">
-<blockquote>It is not recommended that Level AAA conformance be required as a general policy for entire sites because it is not possible to satisfy all Level AAA success criteria for some content.</blockquote></div>
+<blockquote>It is not recommended that Level AAA conformance be required as a general policy for entire sites because it is not possible to satisfy all Level AAA success criteria for some content.</blockquote>
 
 <div class="note wcag2ict">
-These two notes also apply, as written, to non-web software and non-web documents.</div>
+This commentary also applies, as written, to non-web software and non-web documents.</div>
   
 ### 1. Perceivable
 
@@ -347,7 +346,7 @@ With these substitutions, it would read:
 - has a contrast ratio of at least 3:1 between the same pixels in the focused and unfocused states.
 
 Exceptions:
-- The focus indicator is determined by the **[[user agent](https://www.w3.org/TR/WCAG22/#dfn-user-agents) or other platform software]** and cannot be adjusted by the author, or
+- The focus indicator is determined by the <INS>[**[user agent](https://www.w3.org/TR/WCAG22/#dfn-user-agents) or other platform software**]</INS> and cannot be adjusted by the author, or
 - The focus indicator and the indicator's background color are not modified by the author.
 
 <div class="note">
@@ -359,7 +358,7 @@ Examples of sub-components that may receive a focus indicator are menu items in 
 
 <div class="note">
 
-Contrast calculations can be based on colors defined within the [technology](https://www.w3.org/TR/WCAG22/#dfn-technologies) (such as HTML, CSS and SVG). Pixels modified by **[user agent or platform software]** resolution enhancements and anti-aliasing can be ignored.</div>
+Contrast calculations can be based on colors defined within the [technology](https://www.w3.org/TR/WCAG22/#dfn-technologies) (such as HTML, CSS and SVG). Pixels modified by <INS>[**user agent or platform software**]</INS> resolution enhancements and anti-aliasing can be ignored.</div>
 
 <div class="note wcag2ict">
 
@@ -419,7 +418,7 @@ This applies directly as written, and as described in [Intent from Understanding
 
 With these substitutions, it would read: 
 
-**2.5.6 Concurrent Input Mechanisms:** **[[Content](#content-on-and-off-the-web)]** does not restrict use of input modalities available on a platform except where the restriction is [essential](https://www.w3.org/TR/WCAG22/#dfn-essential), required to ensure the security of the content, or required to respect user settings.
+**2.5.6 Concurrent Input Mechanisms:** <INS>[**[Content](#content-on-and-off-the-web)**]</INS> does not restrict use of input modalities available on a platform except where the restriction is [essential](https://www.w3.org/TR/WCAG22/#dfn-essential), required to ensure the security of the content, or required to respect user settings.
 
 ### 3. Understandable
 
