@@ -1,7 +1,7 @@
 Comments on Level AAA success criteria
 --------------------------------------
 
-The sections that follow contain guidance on applying the Level AAA success criteria from WCAG 2 to non-web documents and non-web software. The text of each success criterion from WCAG 2 is copied as quoted text. Following that, the WCAG2ICT guidance is provided. The WCAG2ICT guidance can be found in the sections where the headings begin with "Applying..." to highlight that this is the content specific to this document. within these sections, custom notes added by WCAG2ICT are marked with the text "ADDED".
+The sections that follow contain guidance on applying the Level AAA success criteria from WCAG 2 to non-web documents and non-web software. The text of each success criterion from WCAG 2 is copied as quoted text. Following that, the WCAG2ICT guidance is provided. The WCAG2ICT guidance can be found in the sections where the headings begin with "Applying..." to highlight that this is the content specific to this document. Within these sections, custom notes added by WCAG2ICT are marked with the text "ADDED".
 
 WCAG 2 makes some specific commentary regarding Level AAA success criteria that are included below.
 
