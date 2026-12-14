@@ -225,7 +225,7 @@ This applies directly as written, and as described in [Intent from Understanding
 
 ##### re-authenticating
 
-###### Applying 2.2.5 Re-authenticating to non-web documents and non-web software
+###### Applying SC 2.2.5 Re-authenticating to non-web documents and non-web software
 
 This applies directly as written, and as described in [Intent from Understanding Success Criterion 2.2.5](https://www.w3.org/WAI/WCAG22/Understanding/re-authenticating.html#intent).
 
@@ -322,7 +322,7 @@ In non-web software, examples of where headings might be needed are in sections 
 
 ##### focus-not-obscured-enhanced
 
-###### Applying 2.4.12 Focus Not Obscured (Enhanced) to non-web documents and non-web software
+###### Applying SC 2.4.12 Focus Not Obscured (Enhanced) to non-web documents and non-web software
 
 This applies directly as written, and as described in [Intent from Understanding Success Criterion 2.4.12](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-enhanced.html#intent).
 
@@ -335,7 +335,7 @@ For general guidance, see also the [comments on closed functionality](#comments-
 
 ##### focus-appearance
 
-###### Applying 2.4.13 Focus Appearance to non-web documents and non-web software
+###### Applying SC 2.4.13 Focus Appearance to non-web documents and non-web software
 
 This applies directly as written, and as described in [Intent from Understanding Success Criterion 2.4.13](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html#intent), replacing “user agent” with “user agent or other platform software”.
 
@@ -375,7 +375,7 @@ For general guidance, see also the [comments on closed functionality](#comments-
 
 ##### target-size-enhanced
 
-###### Applying 2.5.5 Target Size (Enhanced) to non-web documents and non-web software
+###### Applying SC 2.5.5 Target Size (Enhanced) to non-web documents and non-web software
 
 This applies directly as written, and as described in [Intent from Understanding Success Criterion 2.5.5](https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html#intent), replacing “user agent” with “user agent or other platform software”.
 
@@ -412,7 +412,7 @@ For general guidance, see also the [comments on closed functionality](#comments-
 
 ##### concurrent-input-mechanisms
 
-###### Applying 2.5.6 Concurrent Input Mechanisms to non-web documents and non-web software
+###### Applying SC 2.5.6 Concurrent Input Mechanisms to non-web documents and non-web software
 
 This applies directly as written, and as described in [Intent from Understanding Success Criterion 2.5.6](https://www.w3.org/WAI/WCAG22/Understanding/concurrent-input-mechanisms.html#intent), replacing “Web content” with “Content”.
 
@@ -460,7 +460,7 @@ Help is a mechanism for software that can provide explanations of abbreviations.
 
 ##### reading-level
 
-###### Applying 3.1.5 Reading Level to non-web documents and non-web software
+###### Applying SC 3.1.5 Reading Level to non-web documents and non-web software
 
 This applies directly as written, and as described in [Intent from Understanding Success Criterion 3.1.5](https://www.w3.org/WAI/WCAG22/Understanding/reading-level.html#intent).
 
