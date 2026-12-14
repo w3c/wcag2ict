@@ -314,7 +314,7 @@ For general guidance, see also the [comments on closed functionality](#comments-
 
 ###### Applying SC 2.4.10 Section Headings to non-web documents and non-web software
 
-This applies directly as written, and as described in [Intent from Understanding Success Criterion 2.4.10](https://www.w3.org/WAI/WCAG22/Understanding/section-headings.html).
+This applies directly as written, and as described in [Intent from Understanding Success Criterion 2.4.10](https://www.w3.org/WAI/WCAG22/Understanding/section-headings.html#intent).
 
 <div class="note wcag2ict software">
 In non-web software, examples of where headings might be needed are in sections of writing, help, and long responses to AI prompts.
@@ -426,13 +426,13 @@ With these substitutions, it would read:
 
 ##### unusual-words
 
-###### Applying 3.1.3 Unusual Words to non-web documents
+###### Applying SC 3.1.3 Unusual Words to non-web documents
 
 This success criterion is problematic to apply directly to non-web documents because not all document formats provide support for a [mechanism](https://www.w3.org/TR/WCAG22/#dfn-mechanism) to provide definitions of words or phrases. Where the non-web document format provides such a mechanism, the non-web document should work with these features to the extent the format provides. Doing so would still address the user needs identified in [Intent from Understanding Success Criterion 3.1.3](https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html#intent).
 
-###### Applying 3.1.3 Unusual Words to non-web software
+###### Applying SC 3.1.3 Unusual Words to non-web software
 
-This success criterion applies as written, as described in [Intent from Understanding Success Criterion 3.1.3](https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html#intent).
+This applies directly as written, and as described in [Intent from Understanding Success Criterion 3.1.3](https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html#intent).
 
 <div class="note wcag2ict software">
 
@@ -445,13 +445,13 @@ For general guidance, see also the [comments on closed functionality](#comments-
 
 ##### abbreviations
 
-##### Applying SC 3.1.4 Abbreviations to non-web documents 
+###### Applying SC 3.1.4 Abbreviations to non-web documents 
 
 This success criterion is problematic to apply directly to non-web documents because not all document formats provide support for a [mechanism](https://www.w3.org/TR/WCAG22/#dfn-mechanism) to provide the expanded form or meaning of [abbreviations](https://www.w3.org/TR/WCAG22/#dfn-abbreviations). Where the non-web document format provides such a mechanism, the non-web document should work with these features to the extent the format provides. Doing so would still address the user needs identified in [Intent from Understanding Success Criterion 3.1.4](https://w3.org/WAI/WCAG22/Understanding/abbreviations.html#intent).
 
-##### Applying SC 3.1.4 Abbreviations to non-web software
+###### Applying SC 3.1.4 Abbreviations to non-web software
 
-This success criterion applies as written, as described in [Intent from Understanding Success Criterion 3.1.4](https://w3.org/WAI/WCAG22/Understanding/abbreviations.html#intent).
+This applies directly as written, and as described in [Intent from Understanding Success Criterion 3.1.4](https://w3.org/WAI/WCAG22/Understanding/abbreviations.html#intent).
 
 <div class="note wcag2ict software">
 
@@ -471,13 +471,13 @@ Help can be a mechanism for providing [supplemental content](https://www.w3.org/
 
 ##### pronunciation
 
-##### Applying SC 3.1.6 Pronunciation to non-web documents 
+###### Applying SC 3.1.6 Pronunciation to non-web documents 
 
 This success criterion is problematic to apply directly to non-web documents because not all document formats provide support for a [mechanism](https://www.w3.org/TR/WCAG22/#dfn-mechanism) to identify the specific pronunciation of words where meaning of the words, in context, is ambiguous without knowing the pronunciation. Where the non-web document format provides such a mechanism, the non-web document should work with these features to the extent the format provides. Doing so would still address the user needs identified in [Intent from Understanding Success Criterion 3.1.6](https://www.w3.org/WAI/WCAG22/Understanding/pronunciation.html#intent).
 
-##### Applying SC 3.1.6 Pronunciation to non-web software
+###### Applying SC 3.1.6 Pronunciation to non-web software
 
-This success criterion applies as written, as described in [Intent from Understanding Success Criterion 3.1.6](https://www.w3.org/WAI/WCAG22/Understanding/pronunciation.html#intent).
+This applies directly as written, and as described in [Intent from Understanding Success Criterion 3.1.6](https://www.w3.org/WAI/WCAG22/Understanding/pronunciation.html#intent).
 
 <div class="note wcag2ict software">
 
