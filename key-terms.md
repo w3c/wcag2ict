@@ -157,7 +157,7 @@ A single software component may have both platform and non-platform aspects.</di
   
 Examples of platforms are: desktop operating systems; embedded operating systems, including mobile systems; web browsers; plug-ins to web browsers that render a particular media or format; and sets of components that allow other applications to execute, such as applications which support macros or scripting.</div>
 
-This definition is based on the definition of "platform software" found in [[ISO_9241-171]] and [[ISO/IEC_13066-1]].</DL>
+This definition is based on the definition of "platform software" found in [ISO_9241-171](https://www.iso.org/standard/39080.html) [[ISO_9241-171]] and [ISO/IEC_13066-1](https://www.iso.org/standard/53770.html) [[ISO/IEC_13066-1]].</DL>
 
 ### Set of documents
 
