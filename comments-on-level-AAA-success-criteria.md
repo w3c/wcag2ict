@@ -1,7 +1,7 @@
 Comments on Level AAA success criteria
 --------------------------------------
 
-The sections that follow contain guidance on applying the Level AAA success criteria from WCAG 2 to non-web documents and non-web software. The text of each success criterion from WCAG 2 is copied as quoted text. Following that, the WCAG2ICT guidance is provided. The WCAG2ICT guidance can be found in the sections where the headings begin with "Applying..." to highlight that this is the content specific to this document. Within these sections custom notes added by WCAG2ICT are marked with the text "ADDED".
+The sections that follow contain guidance on applying the Level AAA success criteria from WCAG 2 to non-web documents and non-web software. The text of the principles and guidelines is not quoted in this section to avoid unnecessary repetition, but. Numnbers and titles are kept to facilitate orientation. The text of each success criterion from WCAG 2 is copied as quoted text. Following that, the WCAG2ICT guidance is provided. The WCAG2ICT guidance can be found in the sections where the headings begin with "Applying..." to highlight that this is the content specific to this document. Within these sections custom notes added by WCAG2ICT are marked with the text "ADDED".
 
 WCAG 2 makes some specific commentary regarding Level AAA success criteria that are included below.
 
@@ -192,7 +192,7 @@ A "device-independent keyboard interface service" refers to the platform service
 Inclusion of an on-screen keyboard can be done as well but does not satisfy this requirement since it does not allow for the use of keyboard alternatives whereas support of input from the device-independent keyboard interface service does.</div>
 
 <div class="note wcag2ict software">
-This success criterion does not imply that non-web software always needs to directly support a keyboard or “keyboard interface” if one is not provided by the platform software. But if one is provided, the software needs to make all functionality available through it - unless the exception applies.</div>
+This success criterion does not imply that non-web software always needs to directly support a keyboard or “keyboard interface” if one is not provided by the platform software. But if one is provided, the software needs to make all functionality available through it.</div>
 
 <div class="note wcag2ict software">
 This success criterion also does not imply that non-web software always needs to provide its own virtual keyboard. But if it does, then the non-web software still needs to support keyboard input from any keyboard interface provided by the platform software.</div>
@@ -239,7 +239,7 @@ For general guidance, see also the [comments on closed functionality](#comments-
 
 This applies directly as written, and as described in [Intent from Understanding Success Criterion 2.2.6](https://www.w3.org/WAI/WCAG22/Understanding/timeouts.html#intent).
 
-<div class="note wcag2ict">
+<div class="note wcag2ict software">
 
 In non-web software, security requirements may affect how user data can be preserved following a period of inactivity. Preserving user data for more than 20 hours does not necessarily require maintaining an active session for that period. Implementations should consider applicable security and privacy requirements when using data preservation as an approach to satisfying this success criterion.</div>
 
@@ -385,7 +385,7 @@ With these substitutions, it would read:
 
 <dl>
   <dt>Equivalent</dt>
-    <dd>The target is available through an equivalent link or control on the same page that is at least 44 by 44 CSS pixels;</dd>
+    <dd>The target is available through an equivalent link or control <ins>[<b>in the same non-web document</b>]</ins> or <ins>[<b>in the same non-web software</b>]</ins> that is at least 44 by 44 CSS pixels;</dd>
   <dt>Inline</dt>
     <dd>The target is in a sentence or block of text;</dd>
   <dt>User Agent Control</dt>
