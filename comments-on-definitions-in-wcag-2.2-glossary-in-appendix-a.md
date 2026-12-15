@@ -1,7 +1,7 @@
 Comments on definitions in WCAG 2 Glossary
 ----------------------------------------------------------
     
-The sections that follow are organized according to the glossary from WCAG 2. The text of each term from WCAG 2 is copied as quoted text. Following that, the WCAG2ICT guidance is provided. The WCAG2ICT guidance can be found in the sections where the headings begin with "Applying..." to highlight that this is the content specific to this document. Within these sections custom notes added by WCAG2ICT are marked with the text "ADDED".
+The sections that follow are organized according to the glossary from WCAG 2. The text of each term from WCAG 2 is copied as quoted text. Following that, the WCAG2ICT guidance is provided. The WCAG2ICT guidance can be found in the sections where the headings begin with "Applying..." to highlight that this is the content specific to this document. Within these sections, custom notes added by WCAG2ICT are marked with the text "ADDED".
 
 The following is a complete list of definitions from the WCAG 2 glossary. Some items apply to all technologies and do not require additional guidance in this document; guidance on the remainder follows.
 
@@ -378,6 +378,8 @@ with at least 18 point or 14 point bold or font size that would yield equivalent
 <div class="note">
 
 Fonts with extraordinarily thin strokes or unusual features and characteristics that reduce the familiarity of their letter forms are harder to read, especially at lower contrast levels.</div>
+
+<div class="note">
 
 Font size is the size when the content is delivered. It does not include resizing that may be done by a user.</div>
 <div class="note">
