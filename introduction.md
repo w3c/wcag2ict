@@ -140,12 +140,6 @@ The following changes and additions have been made to update the December 2025 W
 ### Comparison with the 2013 WCAG2ICT Note
 
 The following changes and additions have been made to update the 2013 WCAG2ICT document to incorporate the [new features in WCAG 2.1](https://www.w3.org/TR/WCAG21/#new-features-in-wcag-2-1), the [new features in WCAG 2.2](https://www.w3.org/TR/WCAG22/#new-features-in-wcag-2-2) (inclusive of the change to 4.1.1 Parsing, as described in the [Comparison with WCAG 2.1](https://www.w3.org/TR/WCAG22/#comparison-with-wcag-2-1)), and the addition of Level AAA success criteria.
-<div class="note">
-<ul>
-<li>All of the existing sections from 2013 have undergone close review by the WCAG2ICT Task Force and been approved by the Accessibility Guidelines Working Group.</li>
-<li>Many sections needed only minor editorial and link URL updates, such as the guidance for the original success criteria of WCAG 2.0.</li>
-</ul>
-</div>
 
 * New [Background](#background) section describing the history and known uses of WCAG2ICT.
 * New key terms introduced by WCAG2ICT:
@@ -174,38 +168,6 @@ The following changes and additions have been made to update the 2013 WCAG2ICT d
   - [Success Criterion 3.2.6 Consistent Help](#consistent-help)
   - [Success Criterion 3.3.7 Redundant Entry](#redundant-entry)
   - [Success Criterion 3.3.8 Accessible Authentication (Minimum)](#accessible-authentication-minimum)
-* WCAG 2.1 and 2.2 Level AAA success criteria:
-  - [1.2.6 Sign Language (Prerecorded)](#sign-language-prerecorded)
-  - [1.2.7 Extended Audio Description (Prerecorded)](#extended-audio-description-prerecorded)
-  - [1.2.8 Media Alternative (Prerecorded)](#media-alternative-prerecorded)
-  - [1.2.9 Audio-only (Live)](#audio-only-live)
-  - [1.3.6 Identify Purpose](#identify-purpose)
-  - [1.4.6 Contrast (Enhanced)](#contrast-enhanced)
-  - [1.4.7 Low or No Background Audio](#low-or-no-background-audio)
-  - [1.4.8 Visual Presentation](#visual-presentation)
-  - [1.4.9 Images of Text (No Exception)](#images-of-text-no-exception)
-  - [2.1.3 Keyboard (No Exception)](#keyboard-no-exception)
-  - [2.2.3 No Timing](#no-timing)
-  - [2.2.4 Interruptions](#interruptions)
-  - [2.2.5 Re-authenticating](#re-authenticating)
-  - [2.2.6 Timeouts](#timeouts)
-  - [2.3.2 Three Flashes](#three-flashes)
-  - [2.3.3 Animation from Interactions](#animation-from-interactions)
-  - [2.4.8 Location](#location)
-  - [2.4.9 Link Purpose (Link Only)](#link-purpose-link-only)
-  - [2.4.10 Section Headings](#section-headings)
-  - [2.4.12 Focus Not Obscured (Enhanced)](#focus-not-obscured-enhanced)
-  - [2.4.13 Focus Appearance](#focus-appearance)
-  - [2.5.5 Target Size (Enhanced)](#target-size-enhanced)
-  - [2.5.6 Concurrent Input Mechanisms](#concurrent-input-mechanisms)
-  - [3.1.3 Unusual Words](#unusual-words)
-  - [3.1.4 Abbreviations](#abbreviations)
-  - [3.1.5 Reading Level](#reading-level)
-  - [3.1.6 Pronunciation](#pronunciation)
-  - [3.2.5 Change on Request](#change-on-request)
-  - [3.3.5 Help](#help)
-  - [3.3.6 Error Prevention (All)](#error-prevention-all)
-  - [3.3.9 Accessible Authentication (Enhanced)](#accessible-authentication-enhanced)
 * Obsolete and removed WCAG 2.2 success criteria (and for which errata exist for WCAG 2.0 and 2.1):
   - [Success Criterion 4.1.1 Parsing](#parsing22)
 * New terms from WCAG 2.1 and 2.2:
